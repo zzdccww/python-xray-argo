@@ -10,8 +10,8 @@ name: Streamlit keep-alive
 
 on:
   schedule:
-    # 每 6 小时一次（UTC）。Streamlit 休眠阈值是 12 小时，6 小时可留足容错
-    - cron: "17 */6 * * *"
+    # 每天 5 次（UTC 00/05/10/15/20 点），相邻触发间隔约 4–5 小时
+    - cron: "17 0,5,10,15,20 * * *"
   workflow_dispatch:
 
 permissions:

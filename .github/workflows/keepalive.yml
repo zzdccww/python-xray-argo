@@ -11,7 +11,7 @@ name: Streamlit keep-alive
 on:
   schedule:
     # 每天 5 次（UTC 00/05/10/15/20 点），相邻触发间隔约 4–5 小时
-    - cron: "17 0,5,10,15,20 * * *"
+    - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
